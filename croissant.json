@@ -7,13 +7,13 @@
   "@type": "cr:Dataset",
   "name": "MLAuditBench",
   "description": "MLAuditBench: An interactive RL environment for evaluating LLM agents on ML experiment integrity auditing. Contains 56 synthetic ML experiments across 3 difficulty tiers and 8 violation types.",
-  "url": "https://huggingface.co/spaces/DeltaDreamers/ml-audit-env",
+  "url": "https://huggingface.co/spaces/mlauditbench-anon/ml-audit-env",
   "license": "https://opensource.org/licenses/MIT",
   "version": "1.2.0",
   "datePublished": "2026-03-30",
   "creator": {
     "@type": "Organization",
-    "name": "DeltaDreamers"
+    "name": "Anonymous Authors"
   },
   "keywords": [
     "reinforcement-learning",
@@ -23,13 +23,13 @@
     "llm-benchmark",
     "agent-evaluation"
   ],
-  "citation": "MLAuditBench: An Interactive Environment for Evaluating LLM Agents on ML Experiment Integrity Auditing. DeltaDreamers, 2026.",
+  "citation": "MLAuditBench: An Interactive Environment for Evaluating LLM Agents on ML Experiment Integrity Auditing. Anonymous Authors, 2026.",
   "distribution": [
     {
       "@type": "cr:FileObject",
       "name": "environment-source",
       "description": "Source code for the MLAuditBench environment",
-      "contentUrl": "https://huggingface.co/spaces/DeltaDreamers/ml-audit-env",
+      "contentUrl": "https://huggingface.co/spaces/mlauditbench-anon/ml-audit-env",
       "encodingFormat": "application/zip"
     },
     {

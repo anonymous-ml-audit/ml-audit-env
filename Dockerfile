@@ -1,7 +1,7 @@
 FROM python:3.11-slim
 
-LABEL maintainer="DeltaDreamers"
-LABEL org.opencontainers.image.source="https://huggingface.co/spaces/DeltaDreamers/ml-audit-env"
+LABEL maintainer="Anonymous Authors"
+LABEL org.opencontainers.image.source="https://huggingface.co/spaces/mlauditbench-anon/ml-audit-env"
 
 ENV PYTHONUNBUFFERED=1
 ENV PORT=7860
